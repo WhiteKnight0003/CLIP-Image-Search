@@ -10,3 +10,4 @@ wheels/
 .venv
 data
 content.ipynb
+image_files.txt
